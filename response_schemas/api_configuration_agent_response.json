@@ -1,0 +1,30 @@
+{
+  "agent_name": "API Configuration Agent",
+  "agent_id": "699a512cc0717306350423db",
+  "description": "Validates user-provided API keys and endpoints by performing test calls, reports connection status, estimates token pricing for the selected model, and confirms budget parameters are properly set",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "provider": "string",
+    "status": "string",
+    "message": "string",
+    "cost_per_1k_input": "string",
+    "cost_per_1k_output": "string",
+    "recommended_budget": "string",
+    "model_capabilities": "string",
+    "error_details": "string",
+    "fix_suggestions": "string"
+  },
+  "example_response": {
+    "provider": "sample string",
+    "status": "sample string",
+    "message": "sample string",
+    "cost_per_1k_input": "sample string",
+    "cost_per_1k_output": "sample string",
+    "recommended_budget": "sample string",
+    "model_capabilities": "sample string",
+    "error_details": "sample string",
+    "fix_suggestions": "sample string"
+  }
+}

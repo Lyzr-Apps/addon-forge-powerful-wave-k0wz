@@ -1,0 +1,21 @@
+{
+  "nodes": [
+    {"id": "input_node", "type": "Input", "label": "User Addon Specs", "nodeCategory": "input"},
+    {"id": "manager_agent", "type": "Agent", "label": "Addon Generation Coordinator", "nodeCategory": "agent"},
+    {"id": "code_gen_agent", "type": "Agent", "label": "Code Generation Agent", "nodeCategory": "agent"},
+    {"id": "layout_toc_agent", "type": "Agent", "label": "Layout & TOC Agent", "nodeCategory": "agent"},
+    {"id": "leveling_agent", "type": "Agent", "label": "Leveling Guide Agent", "nodeCategory": "agent"},
+    {"id": "api_config_agent", "type": "Agent", "label": "API Configuration Agent", "nodeCategory": "agent"},
+    {"id": "output_node", "type": "Output", "label": "Generated Addon ZIP", "nodeCategory": "end"}
+  ],
+  "edges": [
+    {"source": "input_node", "target": "manager_agent"},
+    {"source": "manager_agent", "target": "code_gen_agent"},
+    {"source": "manager_agent", "target": "layout_toc_agent"},
+    {"source": "manager_agent", "target": "leveling_agent"},
+    {"source": "code_gen_agent", "target": "output_node"},
+    {"source": "layout_toc_agent", "target": "output_node"},
+    {"source": "leveling_agent", "target": "output_node"},
+    {"source": "input_node", "target": "api_config_agent"}
+  ]
+}

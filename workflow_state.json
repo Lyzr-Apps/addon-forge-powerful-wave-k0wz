@@ -1,0 +1,9 @@
+{
+  "agents": {
+    "addon_generation_coordinator": {"agent_id": "699a512bc0717306350423d9", "type": "manager"},
+    "code_generation_agent": {"agent_id": "699a510877fba476f42da05f", "type": "sub-agent"},
+    "layout_toc_agent": {"agent_id": "699a510877fba476f42da061", "type": "sub-agent"},
+    "leveling_guide_agent": {"agent_id": "699a5109806e906f9a18ad2b", "type": "sub-agent"},
+    "api_configuration_agent": {"agent_id": "699a512cc0717306350423db", "type": "independent"}
+  }
+}

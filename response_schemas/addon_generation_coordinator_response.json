@@ -1,0 +1,52 @@
+{
+  "agent_name": "Addon Generation Coordinator",
+  "agent_id": "699a512bc0717306350423d9",
+  "description": "Coordinates the full addon generation workflow \u2014 routes user specifications to specialized sub-agents, aggregates all generated files, validates completeness, assembles folder structure, tracks cumulative API cost against $10 budget cap, and packages final output",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "addon_name": "string",
+    "files": [
+      {
+        "filename": "string",
+        "path": "string",
+        "content": "string",
+        "type": "string"
+      }
+    ],
+    "total_files": "number",
+    "estimated_cost": "string",
+    "budget_remaining": "string",
+    "status": "string",
+    "generation_log": [
+      {
+        "step": "string",
+        "status": "string",
+        "message": "string"
+      }
+    ]
+  },
+  "example_response": {
+    "addon_name": "sample string",
+    "files": [
+      {
+        "filename": "sample string",
+        "path": "sample string",
+        "content": "sample string",
+        "type": "sample string"
+      }
+    ],
+    "total_files": 0,
+    "estimated_cost": "sample string",
+    "budget_remaining": "sample string",
+    "status": "sample string",
+    "generation_log": [
+      {
+        "step": "sample string",
+        "status": "sample string",
+        "message": "sample string"
+      }
+    ]
+  }
+}
